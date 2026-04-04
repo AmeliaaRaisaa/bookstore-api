@@ -7,10 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 class Book extends Model
 {
     protected $fillable = [
-    'title',
-    'author',
-    'description',
-    'isbn',
-    'published_date'
-];
+        'title',
+        'author',
+        'published_year',
+    ];
 }
